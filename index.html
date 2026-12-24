@@ -1,686 +1,312 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="dark">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shodhan Kumar Shetty | Software Engineer Portfolio</title>
-    <meta name="description" content="Premium recruiter-focused portfolio of Shodhan Kumar Shetty, a Computer Science Engineer specializing in Android, full-stack, AI, and IoT applications.">
-    <meta name="keywords" content="Shodhan Kumar Shetty, Android Developer, Full-Stack Developer, AI Engineer, Software Engineer Portfolio, Kotlin, React, Node.js">
-    <meta name="author" content="Shodhan Kumar Shetty">
-    <meta property="og:title" content="Shodhan Kumar Shetty | Software Engineer Portfolio">
-    <meta property="og:description" content="Android Development, Full-Stack Engineering, AI applications, IoT projects, publications, certifications, and internship experience.">
-    <meta property="og:type" content="website">
-    <link rel="stylesheet" href="style.css?v=20260614-content">
-</head>
-<body>
-    <div class="scroll-progress" id="scrollProgress" aria-hidden="true">
-        <div class="scroll-progress__bar" id="scrollProgressBar"></div>
-    </div>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shodhan Kumar Shetty | Software Engineer</title>
+<meta name="description" content="Full-stack and Android projects, hosting support at UnifyCX, research and credentials from Shodhan Kumar Shetty in Mangalore, India.">
+<style>
+@font-face{font-family:Manrope;font-display:swap;src:url(Manrope_400Regular.ttf)}@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(Manrope_700Bold.ttf)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{--bg:#060911;--fg:#f6f8ff;--dim:#a9b3c7;--accent:#709eff;--line:#222c40;--panel:#0c1220;margin:0;background:var(--bg);color:var(--fg);font:1rem/1.65 Manrope,sans-serif}body.light{--bg:#f8faff;--fg:#101729;--dim:#45516b;--accent:#2858cb;--line:#ccd6ea;--panel:white}
+.wrap{width:min(1180px,88%);margin:auto}a,button,summary{color:inherit;cursor:pointer;text-decoration:none;transition:.2s}button,input,textarea{font:inherit;color:inherit;border:none;background:none;padding:0}a:hover,summary:hover,button:hover,.active,.brand span,h1 span,.link,small{color:var(--accent)}button,a,summary{touch-action:manipulation}svg{vertical-align:middle;flex:none}
+header{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);z-index:5}
+.bar,nav,.brand,.btn,.social,.actions,.intro,.docs,.link,.toolbar,.filters,.filters div,footer{display:flex;align-items:center}
+.bar{height:80px;gap:22px}.brand{font-weight:bold;font-size:1.4rem;letter-spacing:-1px}.brand svg{margin-right:10px}
+nav{margin:auto;gap:clamp(18px,2.5vw,42px);font-size:.94rem;color:var(--dim);font-weight:bold}
+nav>a{position:relative}nav>a.active:after{content:'';position:absolute;bottom:-10px;left:25%;width:50%;height:2px;background:var(--accent)}
+#more{position:relative}#more div{position:absolute;top:40px;background:var(--panel);padding:12px;border:1px solid var(--line);border-radius:12px;left:-20px}#more a{display:block;padding:8px 15px}
+summary{list-style:none;font-weight:bold}summary::-webkit-details-marker{display:none}summary:after{content:'+';float:right;margin-left:10px;color:var(--accent)}details[open]>summary:after{content:'−'}#more summary:after{content:'';width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin-top:7px}
+#menu{display:none}.btn{justify-content:center;gap:10px;font-size:.94rem;font-weight:bold;padding:13px 21px;border:1px solid color-mix(in srgb,var(--dim) 32%,transparent);border-radius:10px}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}.talk{padding:9px 21px}.primary{color:white;background:#3168f5;border-color:#427bff;box-shadow:0 5px 28px #1557ff30}.primary:hover{background:#2358d7;color:white}
+#hero{overflow:hidden;background:radial-gradient(ellipse 45% 64% at 76% 44%,#154cff20,transparent)}.hero{display:grid;grid-template-columns:55% 45%;align-items:center;position:relative;padding:clamp(62px,8vh,105px) 0;min-height:min(76svh,790px)}
+.copy{position:relative;z-index:1;pointer-events:none}.copy a{pointer-events:auto}.intro,section small{font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);font-weight:bold}.intro{gap:13px}.intro span{width:38px;height:2px;background:var(--accent)}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(3rem,6.55vw,5.7rem);line-height:1.06;letter-spacing:-.065em;margin:19px 0 23px -4px}
+h2{font-size:clamp(2rem,3.6vw,3.2rem);letter-spacing:-.045em;line-height:1.16;margin:12px 0 36px}#hero h2{font-size:clamp(1.25rem,2.12vw,1.8rem);margin:0;letter-spacing:-.03em;color:var(--accent)}
+p,li,aside,footer{color:var(--dim)}p{margin:16px 0}.copy p{font-size:1.1rem;max-width:490px}.actions,.docs,.filters,.filters div{flex-wrap:wrap;gap:14px;margin-top:30px}.social{gap:22px;margin-top:32px;color:var(--dim)}.social small{display:flex;align-items:center;gap:6px;color:inherit;border-left:1px solid var(--line);padding-left:20px;font-weight:400;text-transform:none;letter-spacing:0;font-size:.92rem}.social small svg{width:17px}
+.art{position:relative;width:114%;margin-left:-9%;align-self:center;margin-block:-9%}canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}canvas:active{cursor:grabbing}#pause{position:absolute;bottom:10%;right:12%;border:1px solid var(--line);background:var(--bg);width:36px;height:36px;border-radius:50%;color:var(--dim)}#pause svg{width:16px}
+.stats{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:32px 0}.stats div{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:20px;font-size:.93rem;color:var(--dim)}.stats div+div{border-left:1px solid var(--line)}.stats svg{grid-row:span 2;width:32px;height:32px;color:var(--accent)}.stats strong{font-size:2rem;color:var(--fg);line-height:1.25}
+.wrap>section{padding:88px 0;border-bottom:1px solid var(--line)}.split,.job,.row{display:grid;grid-template-columns:30% 1fr;gap:7%}.split{align-items:center}.split img{width:100%;border-radius:18px}.job,.row{padding:30px 0;border-top:1px solid var(--line)}.row{padding:20px 0}.row p{margin:4px 0}.logo{width:155px;height:76px;background:white no-repeat;border-radius:10px;margin-bottom:16px}.unify.ready{background-image:url(doc/UnifyCX.webp);background-size:630px auto;background-position:center -3px}.mind.ready{background-image:url(doc/InternshipCertificate.webp);background-size:730px auto;background-position:-67px -11px}
+h3{font-size:1.5rem;line-height:1.35;letter-spacing:-.03em;margin-bottom:8px}.job b,.row>b{color:var(--accent)}.docs{gap:22px;margin:24px 0}.link{display:inline-flex;gap:8px;font-weight:bold;overflow-wrap:anywhere}.link:hover{text-decoration:underline}.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.projects article{border-radius:16px;border:1px solid var(--line);overflow:hidden;background:var(--panel)}.visual{display:grid;place-items:center;height:155px;background:repeating-radial-gradient(ellipse at 50% 150%,transparent 0 8px,#92acff35 9px 10px),linear-gradient(135deg,#102049,#2454bf);color:white}.visual svg{width:56px;height:56px;stroke-width:1.2;filter:drop-shadow(0 4px 7px #0005);transition:.4s}.projects article:hover svg{transform:scale(1.15) rotate(-8deg)}.projects article:nth-child(2) .visual{filter:hue-rotate(32deg)}.projects article:last-child .visual{filter:hue-rotate(-58deg)}.pad{padding:24px}.pad h3{margin-top:6px}.pad .link,.pad details{margin-top:20px}
+.skill-badges,.tech-stack{display:flex;gap:8px;flex-wrap:wrap}.skill-badges span,.tech-stack span,.filters button{font-size:.89rem;padding:5px 11px;border-radius:7px;border:1px solid var(--line);color:var(--dim)}
+.filters{justify-content:space-between;margin-bottom:20px}.filters div{margin:0;gap:7px}.filters button[aria-pressed=true]{color:var(--accent);border-color:currentColor}
+input,textarea{background:var(--panel);padding:10px 14px;border:1px solid var(--line);border-radius:8px;max-width:100%}#certifications details{padding:20px 0;border-top:1px solid var(--line)}#results small{display:block;letter-spacing:0;text-transform:none;margin-top:5px}#results summary{position:relative;padding-right:28px}#results summary:after{position:absolute;right:0;top:0}
+#publication h2{max-width:960px}#contact{grid-template-columns:1fr 1fr;align-items:start}form input,textarea{display:block;width:100%;margin:6px 0 16px}footer{justify-content:space-between;padding:28px 0;gap:15px;flex-wrap:wrap}
+dialog{background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:12px;padding:0;width:min(96%,820px);max-height:92dvh}dialog::backdrop{background:#010308da}body:has(dialog[open]){overflow:hidden}.toolbar{padding:12px;gap:16px;font-size:.92rem}.toolbar b{margin-right:auto;text-transform:capitalize}.toolbar a{color:var(--accent)}#close{font-size:1.8rem;width:40px}#pages{max-height:74dvh;overflow:auto}#pages img{display:block;width:100%;border-bottom:2px solid #555}#pages.zoom img{width:1300px}
+@media(max-width:1000px){
+#menu{display:block}nav{display:none}nav.show{display:grid;position:absolute;top:100%;left:0;width:100%;background:var(--panel);padding:18px 6%;gap:0;max-height:80dvh;overflow:auto;box-shadow:0 15px 25px #0004}nav a,#more a{display:block;padding:9px 0}nav>a.active:after,#more summary{display:none}#more:not([open])>div{display:block}#more div{position:static;padding:0;border:none}#more{display:contents}.brand{margin-right:auto}.projects{grid-template-columns:1fr}.projects article{display:grid;grid-template-columns:25% 1fr}.visual{height:100%}.stats div{column-gap:10px;font-size:.83rem}.stats svg{width:24px}.hero{min-height:0}.copy p{font-size:1rem}.btn{font-size:.88rem;padding:12px}.actions{gap:8px}.talk{padding:8px 14px}}
+@media(max-width:760px){
+.bar{height:66px;gap:15px}.brand{font-size:1.16rem}.brand svg{width:30px;margin-right:6px}.wrap{width:89%}.hero,.split,.job,.row,#contact,.projects article{display:block}.hero{padding:44px 0 0}.copy p{max-width:480px}h1{font-size:min(12.6vw,4.9rem);margin:14px 0 20px -2px}.intro{font-size:.78rem}.actions{margin-top:23px}.social{margin-top:22px;gap:17px}.social small{padding-left:14px}.art{margin:22px auto 0;width:min(100%,495px)}#pause{right:8%;bottom:12%}.stats{grid-template-columns:1fr 1fr;row-gap:26px;padding:24px 0}.stats div{justify-content:start;column-gap:9px;font-size:.79rem}.stats div:nth-child(odd){border:none}.stats div:nth-child(even){padding-left:12px}.stats strong{font-size:1.55rem}.wrap>section{padding:52px 0}.split img{max-width:180px;display:block;margin-bottom:24px}.job aside,.row>b{display:block;margin-bottom:16px}.visual{height:125px}.pad{padding:20px}.toolbar{flex-wrap:wrap;gap:8px;padding:8px 14px}.toolbar b{width:100%}#close{margin-left:auto;line-height:1.2}.filters input{width:100%}.docs{gap:14px}form{margin-top:30px}.actions .btn{flex:auto;padding:12px 6px;font-size:.84rem;gap:6px}.actions svg{width:17px}#pages{max-height:66dvh}}
+@media(max-width:365px){.actions .btn{width:100%}.bar{gap:10px}.talk{padding:7px}.stats svg{display:none}.stats div{display:block}.stats strong{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media(max-width:760px){.stats div{grid-template-columns:auto minmax(0,1fr)}}
+@media(min-width:761px) and (max-width:890px){.stats div{font-size:.78rem;column-gap:6px}}
+.stage{width:100%;aspect-ratio:1;position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 49%,#305edc46 0%,#235bef1a 44%,transparent 70%)}
+.stage canvas{position:absolute;inset:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;mask-image:linear-gradient(90deg,transparent,black 4% 96%,transparent)}
+.stage canvas:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.viewer-controls{position:absolute;right:2%;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;background:color-mix(in srgb,var(--bg) 70%,transparent);border:1px solid var(--line);border-radius:24px;color:var(--dim);backdrop-filter:blur(10px)}
+.viewer-controls button,.viewer-controls #pause{position:static;display:grid;place-items:center;width:42px;height:42px;border:0;background:none;font-size:1.3rem;line-height:1;border-radius:50%;color:inherit}
+.viewer-controls button:hover,.viewer-controls #pause:hover{color:var(--accent);background:var(--panel)}
+.viewer-controls button:disabled{opacity:.4;cursor:default}
+.viewer-controls output{font-size:.75rem;font-variant-numeric:tabular-nums;text-align:center}
+.views{display:flex;margin:-2% auto 0;position:relative;width:min(92%,440px);padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:15px}
+.views button{flex:1;min-width:0;padding:10px 0;font:700 .9rem Manrope;color:var(--dim);border-radius:11px}
+.views button:hover{color:var(--accent)}
+.views button[aria-pressed=true]{background:#3067ef;color:white;box-shadow:0 3px 16px #236eff44}
+@media(max-width:1100px){.viewer-controls{right:-1%}.viewer-controls button,.viewer-controls #pause{width:38px;height:38px}.views{width:100%}.views button{font-size:.81rem}}
+@media(max-width:930px){.viewer-controls{flex-direction:row;top:auto;bottom:-44px;right:50%;transform:translateX(50%);border:0;background:transparent;backdrop-filter:none}.viewer-controls button,.viewer-controls #pause{width:44px;height:44px}.viewer-controls output{width:42px}.views{margin:48px auto 0}}
+@media(max-width:760px){.art{margin:12px auto 28px}.views{max-width:400px}.viewer-controls{bottom:-36px}.views button{padding:12px 0}}
+.stage{background:radial-gradient(ellipse 48% 48% at 51% 49%,#176aea52,#1257bf1c 65%,transparent)}
+#poster{position:absolute;width:100%;height:100%;inset:0;object-fit:contain;pointer-events:none}
+.stage canvas{filter:drop-shadow(0 0 12px #007affa1);mask-image:none}
+.light .stage canvas{filter:drop-shadow(0 9px 15px #12458240)}
+.stage:before{content:"";position:absolute;top:var(--ground,92%);left:var(--base,50%);opacity:var(--shadow,1);transform:translate(-50%,-50%);width:60%;height:7%;border-radius:50%;background:radial-gradient(ellipse,#010610d9 0%,#1368cc4f 44%,transparent 72%);pointer-events:none}
+.credit{margin-top:10px;text-align:center;color:var(--dim);font-size:.76rem}
+.credit a{text-decoration:underline;text-underline-offset:3px}
+.viewer-controls{right:-1%}
+.viewer-controls button,.viewer-controls #pause{color:var(--fg)}
+.stage canvas{cursor:grab}.stage canvas:active{cursor:grabbing}
+.art.loading .views,.art.loading .viewer-controls,.art.static .views,.art.static .viewer-controls{visibility:hidden}
+@media(max-width:930px){.viewer-controls{right:50%}}
+@media(min-width:1100px){.hero{padding-block:clamp(65px,9vh,110px)}}
+.globeArt{position:relative;margin-block:-8%}
+#globe{aspect-ratio:1;width:100%;height:auto;touch-action:none;clip-path:circle(48%);user-select:none}
+.globeBar{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;margin-top:-5%}
+.globeBar button,.labHeader button{display:flex;align-items:center;justify-content:center;height:44px;border:1px solid var(--line);border-radius:24px;color:var(--dim);background:var(--panel)}
+.globeBar button:hover,.labHeader button:hover{color:var(--accent);border-color:currentColor}
+#spin,.labHeader button{width:44px}#spin svg{width:16px}
+#lab{width:min(94vw,740px);background:radial-gradient(ellipse at 58% 42%,#102951,#060b16 65%);color:#f6f8ff;--panel:#0c1220;--bg:#060911;--accent:#709eff;--dim:#b1c0da;--fg:#f6f8ff;--line:#243453;border:1px solid var(--line);border-radius:22px;max-height:96dvh;overscroll-behavior:contain}
+.labHeader{display:flex;justify-content:space-between;align-items:center;padding:14px 20px 0}
+.labHeader h3{margin:0;font-size:1.4rem}.labHeader small{font-size:.75rem;text-transform:uppercase;letter-spacing:.14em}.labHeader button{font-size:1.6rem}
+.studio{padding:0 18px 16px}
+.studio .stage{width:min(100%,max(280px,calc(96dvh - 260px)));margin:auto}
+.studio .viewer-controls{position:static;transform:none;flex-direction:row;justify-content:center;width:fit-content;margin:auto;border:0;background:transparent;backdrop-filter:none}
+.studio .stage{margin-bottom:50px}
+.studio .viewer-controls{position:absolute;top:100%;bottom:auto;left:50%;right:auto;transform:translateX(-50%)}
+.studio .viewer-controls button,.studio .viewer-controls #pause{width:44px;height:44px}
+.studio .viewer-controls output{width:46px}
+.studio .views{margin:0 auto;width:min(100%,520px)}
+.studio .views button{min-height:44px}
+#effects{pointer-events:none;filter:none}
+#status{text-align:center;font-size:.84rem;color:var(--dim);margin-top:10px}
+#status:empty{display:none}
+#lab [hidden]{display:none}
+#lab .credit{font-size:.76rem}
+#lab button:disabled{opacity:.55}
+@media(max-width:760px){.globeArt{margin:4px auto 28px}.globeBar{margin-top:-3%}.studio{padding-inline:9px}.studio .views button{font-size:clamp(.72rem,3.35vw,.9rem)}.labHeader{padding:10px 14px 0}}
+#summit{pointer-events:none;filter:none;mask-image:linear-gradient(black 78%,transparent 100%)}
 
-    <div class="loading-screen" id="loadingScreen" aria-hidden="true">
-        <div class="loading-screen__content">
-            <span class="loading-screen__logo">SS</span>
-            <p>Loading portfolio experience...</p>
-        </div>
-    </div>
+.studio .views button:nth-child(2){line-height:1.12;padding:4px 1px;flex:1.12}
+#lab .variants{display:flex;gap:4px;align-items:center;flex:1;max-width:455px;margin-right:8px}
+#lab .variants button{width:auto;padding:4px clamp(5px,1vw,14px);font-size:clamp(.75rem,3.35vw,1rem);line-height:1.2;border-radius:12px;font-weight:700}
+#lab .variants [aria-pressed=true]{color:white;background:#204da1;border-color:#548cff}
+#lab .variants button+button{color:#ffb583;border-color:#874724}
+#lab.hot .variants [aria-pressed=true],#lab.hot .views [aria-pressed=true]{color:#fff;background:linear-gradient(120deg,#aa330c,#c44b13);border-color:#ff9249;box-shadow:0 0 16px #ef480926}
+#lab.hot{background:radial-gradient(ellipse at 50% 45%,#471a0b,#130e11 68%);--line:#643623;--panel:#221717;--dim:#ecd2bf;--accent:#ff9748;border-color:#6a3823}
+#lab.hot .stage{background:radial-gradient(ellipse at 50% 55%,#ff6c0f33,transparent 70%)}
+#lab.hot .stage:before{background:radial-gradient(ellipse,#170606,transparent 70%)}
+#lab.hot #actor3d{filter:none;opacity:1;visibility:visible}
+#lab:not(.hot) #haze{display:none}
+#lab #haze{pointer-events:none;filter:none}
+#lab.hot .views button{font-size:clamp(.68rem,3.1vw,.86rem);padding:4px 1px;line-height:1.18;flex:1}
+#labClose{flex-shrink:0}
+@media(max-width:375px){.labHeader{padding:9px 9px 0}#lab .variants button{font-size:.72rem}#lab.hot .views button{font-size:.635rem}}
 
-    <div class="bg-effects" aria-hidden="true">
-        <div class="bg-gradient bg-gradient--one"></div>
-        <div class="bg-gradient bg-gradient--two"></div>
-        <div class="particles" id="particles"></div>
-        <div class="grid-overlay"></div>
-    </div>
+#lab.hot:not(.pulse) #effects{filter:hue-rotate(193deg) saturate(1.25)}
+#lab.hot #summit{filter:sepia(1) saturate(2.3)}
+#lab .studio .views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+#lab .studio .views button{font-size:clamp(.71rem,3.05vw,.89rem);line-height:1.18;min-height:42px;padding:4px 2px}
+#lab .stage{width:min(100%,max(210px,calc(96dvh - 266px)))}
+footer details{order:1;font-size:.83rem}footer>a{order:2}footer summary{cursor:pointer}
+#lab .variants{display:grid;grid-template-columns:.78fr 1.48fr .99fr;max-width:none;gap:4px;margin-right:6px}
+#lab .variants button{padding:3px 1px;width:100%;min-width:0;height:46px;font-size:clamp(.655rem,2.84vw,.92rem);text-wrap:balance}
+#lab .variants button:nth-child(3){color:#ffa4d4;border-color:#88315e}
+#lab.pink{background:radial-gradient(ellipse at 50% 46%,#502446,#0b0b1b 70%);--line:#603651;--panel:#22152b;--dim:#ebc9db;--accent:#ff79c0;border-color:#713457}
+#lab.pink .variants [aria-pressed=true],#lab.pink .views [aria-pressed=true]{background:linear-gradient(125deg,#911760,#c32674);color:white;border-color:#ff80be;box-shadow:0 0 16px #fa21742a}
+#lab.pink #actor3d{filter:none;opacity:1}
+#lab.pink:not(.ice) #effects{filter:hue-rotate(121deg)}
+#lab.pink.ice #haze{display:block}
+#lab.pink.ice{background:radial-gradient(ellipse at 50% 44%,#406286,#10162b 65%,#0b0b1b)}
+#lab.pink.ice .stage:before{opacity:0}
+#lab.pink.ice canvas:not(#actor3d){mask-image:radial-gradient(ellipse,black 65%,transparent 77%)}
+@media(max-width:360px){#lab .variants button{font-size:9.6px}#lab .studio .views button{font-size:10px}}
+#lab:not(.ice) #iceSound{display:none}
+#iceSound[aria-pressed=true]{color:#ff83c3}
+#iceSound[aria-pressed=true] .off,#iceSound[aria-pressed=false] .on{display:none}
+@media(max-width:360px){#lab.ice .viewer-controls button{width:36px}}
 
-    <header class="site-header" id="top">
-        <div class="container">
-            <div class="nav-shell glass">
-                <a href="#hero" class="brand" aria-label="Go to top">
-                    <span class="brand__mark">SS</span>
-                    <span class="brand__text">
-                        <strong>SHODHAN KUMAR SHETTY</strong>
-                        <small>Computer Science Engineering Graduate | Full-Stack Developer | Android Developer | Salesforce Developer</small>
-                    </span>
-                </a>
-
-                <nav class="nav" aria-label="Primary">
-                    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-
-                    <div class="nav__menu" id="navMenu">
-                        <button class="nav__close" id="navClose" aria-label="Close navigation">
-                            <span></span>
-                            <span></span>
-                        </button>
-                        <ul class="nav__list" id="navList">
-                            <li><a href="#hero" class="nav__link is-active">Home</a></li>
-                            <li><a href="#about" class="nav__link">About</a></li>
-                            <li><a href="#education" class="nav__link">Education</a></li>
-                            <li><a href="#skills" class="nav__link">Skills</a></li>
-                            <li><a href="#experience" class="nav__link">Experience</a></li>
-                            <li><a href="#projects" class="nav__link">Projects</a></li>
-                            <li><a href="#certifications" class="nav__link">Certifications</a></li>
-                            <li><a href="#publication" class="nav__link">Publication</a></li>
-                            <li><a href="#resume" class="nav__link">Resume</a></li>
-                            <li><a href="#contact" class="nav__link">Contact</a></li>
-                        </ul>
-                        <span class="nav__indicator" id="navIndicator" aria-hidden="true"></span>
-                    </div>
-                </nav>
-
-                <div class="nav-resize-handle" id="navResizeHandle" aria-label="Resize navigation panel" role="separator" tabindex="0"></div>
-
-                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">
-                    <span class="theme-toggle__track">
-                        <span class="theme-toggle__thumb"></span>
-                    </span>
-                    <span class="theme-toggle__label">Theme</span>
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero section" id="hero">
-            <div class="container hero__layout">
-                <div class="hero__content reveal">
-                    <span class="eyebrow">Recruiter-focused portfolio</span>
-                    <h1 class="hero__title">
-                        SHODHAN KUMAR SHETTY
-                    </h1>
-                    <h2 class="hero__headline">Computer Science Engineer</h2>
-                    <p class="hero__summary">
-                        Aspiring Computer Science Engineer with a strong commitment to continuous learning, adaptability, and delivering quality results. Passionate about software development, problem-solving, and building practical technology solutions through Android, full-stack, and AI-powered application development.
-                    </p>
-
-                    <div class="hero__highlights">
-                        <span class="pill">Android Development</span>
-                        <span class="pill">Full-Stack Development</span>
-                        <span class="pill">AI-Powered Applications</span>
-                        <span class="pill">Research Publication Author</span>
-                        <span class="pill">Salesforce Ranger</span>
-                    </div>
-
-                    <div class="hero__actions">
-                        <a href="#projects" class="btn btn--primary">View Projects</a>
-                        <a href="doc/resume.pdf" class="btn btn--secondary" id="downloadResumeBtn" download="Shodhan_Kumar_Shetty_Resume.pdf">Download Resume</a>
-                        <a href="#contact" class="btn btn--ghost">Contact Me</a>
-                    </div>
-
-                    <div class="hero__stats">
-                        <article class="stat-card glass">
-                            <strong class="counter" data-target="7" data-suffix="+">0</strong>
-                            <span>Projects</span>
-                        </article>
-                        <article class="stat-card glass">
-                            <strong class="counter" data-target="7" data-suffix="">0</strong>
-                            <span>Certifications</span>
-                        </article>
-                        <article class="stat-card glass">
-                            <strong class="counter" data-target="0" data-suffix="" id="toolsCounter">0</strong>
-                            <span>Tools Worked With</span>
-                        </article>
-                        <article class="stat-card glass">
-                            <strong class="counter" data-target="1" data-suffix="">0</strong>
-                            <span>Research / Review Papers</span>
-                        </article>
-                    </div>
-                </div>
-
-                <div class="hero__visual reveal reveal--delay">
-                    <div class="hero-card glass">
-                        <div class="hero-card__glow"></div>
-                        <div class="hero-card__image-wrap">
-                            <img src="images/profile.jpeg" alt="Portrait of Shodhan Kumar Shetty" class="hero-card__image">
-                        </div>
-                        <div class="hero-card__body">
-                            <div class="hero-card__meta">
-                                <div>
-                                    <span>Primary focus</span>
-                                    <strong>Web Development, Android Development, Database Management</strong>
-                                </div>
-                                <div>
-                                    <span>Special interests</span>
-                                    <strong>AI Tools, Salesforce Development, n8n Workflow Automation</strong>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="about">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">About</span>
-                    <h2>Software engineer profile</h2>
-                    <p>
-                        A concise, recruiter-friendly view of my education, internship exposure, technical direction, and the type of products I enjoy building.
-                    </p>
-                </div>
-
-                <div class="about-grid">
-                    <div class="about-intro glass reveal">
-                        <h3>Professional summary</h3>
-                        <p>
-                            I am an aspiring Computer Science Engineer with hands-on experience in Android development, full-stack systems, AI-assisted product features, and IoT-based problem solving. I focus on building reliable user experiences backed by practical engineering decisions and clean code.
-                        </p>
-                        <p>
-                            Experienced in Android, full-stack, and AI-powered application development through academic projects and internship experience at MindMatrix Inc., with the ability to contribute effectively in collaborative environments.
-                        </p>
-                    </div>
-
-                    <div class="timeline glass reveal reveal--delay">
-                        <article class="timeline__item">
-                            <span class="timeline__dot"></span>
-                            <div class="timeline__content">
-                                <p class="timeline__label">Education</p>
-                                <h3>B.E. Computer Science Engineering</h3>
-                                <p>Alva's Institute of Engineering and Technology, Karnataka — CGPA: 7.68 (2022 – 2026)</p>
-                            </div>
-                        </article>
-                        <article class="timeline__item">
-                            <span class="timeline__dot"></span>
-                            <div class="timeline__content">
-                                <p class="timeline__label">Internship exposure</p>
-                                <h3>Android Developer Intern (GenAI)</h3>
-                                <p>MindMatrix Inc. — Feb 2026 to May 2026. Built AI-powered Namma HomeStay Android app with Jetpack Compose, Firebase, and Gemini AI.</p>
-                            </div>
-                        </article>
-                        <article class="timeline__item">
-                            <span class="timeline__dot"></span>
-                            <div class="timeline__content">
-                                <p class="timeline__label">Career interests</p>
-                                <h3>Mobile, SaaS, AI, and systeSoftware Development, Technical Support, Freelance Tech Services, Database Management, Web Development, Android Development, AI Tools & Automation, Generative AI, IT Supportms</h3>
-                                <p>Interested in Android apps, full-stack product engineering, AI applications, and scalable user-centered systems.</p>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="education">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Education</span>
-                    <h2>Academic background</h2>
-                    <p>
-                        A chronological view of my educational journey, aligned with my latest resume and academic credentials.
-                    </p>
-                </div>
-
-                <div class="education-timeline">
-                    <article class="experience-card glass reveal">
-                        <div class="experience-card__date">2022 – 2026</div>
-                        <div class="experience-card__content">
-                            <div class="education-card__icon" aria-hidden="true">🎓</div>
-                            <h3>Bachelor of Engineering in Computer Science</h3>
-                            <h4>Alva's Institute of Engineering and Technology, Karnataka</h4>
-                            <p><strong>CGPA:</strong> 7.68</p>
-                        </div>
-                    </article>
-
-                    <article class="experience-card glass reveal reveal--delay">
-                        <div class="experience-card__date">2020 – 2022</div>
-                        <div class="experience-card__content">
-                            <div class="education-card__icon" aria-hidden="true">📚</div>
-                            <h3>Pre-University Studies (PCMC)</h3>
-                            <h4>Alva's Pre-University College, Mangalore, Karnataka</h4>
-                            <p><strong>Percentage:</strong> 79.89%</p>
-                        </div>
-                    </article>
-
-                    <article class="experience-card glass reveal reveal--delay-2">
-                        <div class="experience-card__date">Completed 2020</div>
-                        <div class="experience-card__content">
-                            <div class="education-card__icon" aria-hidden="true">🏫</div>
-                            <h3>CBSE</h3>
-                            <h4>M.K. Shetty Central School, Moodbidri, Karnataka</h4>
-                            <p><strong>Percentage:</strong> 72.64%</p>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="skills">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Skills</span>
-                    <h2>Technical stack</h2>
-                    <p>
-                        Organized by domain so recruiters can scan breadth, specialization, and tool familiarity quickly.
-                    </p>
-                </div>
-
-                <div class="skills-grid">
-                    <article class="skill-card glass reveal">
-                        <div class="skill-card__icon">&lt;/&gt;</div>
-                        <h3>Programming Languages</h3>
-                        <div class="skill-badges">
-                            <span>Java</span>
-                            <span>Kotlin (Intermediate)</span>
-                            <span>C (Intermediate)</span>
-                            <span>Python (Basic)</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal reveal--delay">
-                        <div class="skill-card__icon">A</div>
-                        <h3>Android Development</h3>
-                        <div class="skill-badges">
-                            <span>Jetpack Compose</span>
-                            <span>Android SDK</span>
-                            <span>Material 3</span>
-                            <span>Coroutines</span>
-                            <span>Flow</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal reveal--delay-2">
-                        <div class="skill-card__icon">F</div>
-                        <h3>Frontend</h3>
-                        <div class="skill-badges">
-                            <span>React</span>
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal">
-                        <div class="skill-card__icon">B</div>
-                        <h3>Backend</h3>
-                        <div class="skill-badges">
-                            <span>Node.js</span>
-                            <span>Express.js</span>
-                            <span>REST APIs</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal reveal--delay">
-                        <div class="skill-card__icon">D</div>
-                        <h3>Databases &amp; Cloud</h3>
-                        <div class="skill-badges">
-                            <span>PostgreSQL</span>
-                            <span>MySQL</span>
-                            <span>Firebase</span>
-                            <span>Prisma ORM</span>
-                            <span>Cloudinary API</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal reveal--delay-2">
-                        <div class="skill-card__icon">T</div>
-                        <h3>Tools</h3>
-                        <div class="skill-badges">
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>Android Studio</span>
-                            <span>Eclipse</span>
-                            <span>VS Code</span>
-                            <span>Postman</span>
-                            <span>Vercel</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal">
-                        <div class="skill-card__icon">AI</div>
-                        <h3>AI Tools</h3>
-                        <div class="skill-badges">
-                            <span>Cursor</span>
-                            <span>Claude</span>
-                            <span>Codex</span>
-                            <span>Devin</span>
-                            <span>Trae</span>
-                            <span>Replit</span>
-                        </div>
-                    </article>
-
-                    <article class="skill-card glass reveal reveal--delay-2">
-                        <div class="skill-card__icon">D+</div>
-                        <h3>Documentation &amp; Design</h3>
-                        <div class="skill-badges">
-                            <span>Overleaf (LaTeX)</span>
-                            <span>Solid Edge CAD</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="experience">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Experience</span>
-                    <h2>Internship experience</h2>
-                    <p>
-                        Professional internship experience with expanded responsibilities, Salesforce achievements, and verified completion documentation.
-                    </p>
-                </div>
-
-                <div class="experience-timeline">
-                    <article class="experience-card glass reveal experience-card--expanded">
-                        <div class="experience-card__date">February 2026 – May 2026</div>
-                        <div class="experience-card__content">
-                            <h3>Android Developer Intern (GenAI)</h3>
-                            <h4>MindMatrix Inc.</h4>
-
-                            <div class="achievement-badges">
-                                <span class="pill">Salesforce Agentblazer Champion 2025</span>
-                                <span class="pill">Salesforce Agentblazer Champion 2026</span>
-                                <span class="pill">Salesforce Agentforce Innovator 2026</span>
-                                <span class="pill">Salesforce Developer 2025</span>
-                                <span class="pill">Salesforce Ranger</span>
-                            </div>
-
-                            <p class="experience-card__summary">
-                                Completed structured Salesforce Trailhead and Google Skills Boost learning programs while developing the AI-powered Namma HomeStay Android application.
-                            </p>
-
-                            <button class="btn btn--ghost experience-toggle" type="button" aria-expanded="false" aria-controls="experienceDetails">
-                                View full details
-                            </button>
-
-                            <div class="experience-details" id="experienceDetails" hidden>
-                                <ul class="experience-list">
-                                    <li>Completed structured Salesforce Trailhead and Google Skills Boost learning programs.</li>
-                                    <li>Earned Salesforce Agentblazer Champion 2025.</li>
-                                    <li>Earned Salesforce Agentblazer Champion 2026.</li>
-                                    <li>Earned Salesforce Agentforce Innovator 2026.</li>
-                                    <li>Earned Salesforce Developer 2025 certification.</li>
-                                    <li>Achieved Salesforce Ranger status.</li>
-                                    <li>Developed the AI-powered Namma HomeStay Android application.</li>
-                                    <li>Built modern Android UI using Jetpack Compose and Material 3.</li>
-                                    <li>Implemented MVVM Architecture and Repository Pattern.</li>
-                                    <li>Used Kotlin Coroutines and Flow for asynchronous state management.</li>
-                                    <li>Integrated Firebase Firestore for real-time synchronization.</li>
-                                    <li>Integrated Cloudinary for cloud media storage and management.</li>
-                                    <li>Integrated Google Gemini 1.5 Flash for AI-generated homestay descriptions.</li>
-                                    <li>Designed Host and Traveler workflows.</li>
-                                    <li>Participated in testing, debugging, and feature optimization.</li>
-                                </ul>
-                            </div>
-
-                            <div class="project-card__actions">
-                                <a href="doc/InternshipCertificate.pdf" class="btn btn--primary" target="_blank" rel="noopener noreferrer">View Completion Letter</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="projects">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Projects</span>
-                    <h2>Selected engineering work</h2>
-                    <p>
-                        Premium project cards tailored for recruiters, highlighting architecture choices, domain range, and technologies used.
-                    </p>
-                </div>
-
-                <div class="projects-grid">
-                    <article class="project-card glass reveal">
-                        <div class="project-card__header">
-                            <span class="project-card__tag">Android + AI</span>
-                            <h3>Namma-HomeStay Android App</h3>
-                        </div>
-                        <p>
-                            AI Integration: Leveraged Gemini 1.5 Flash to automate professional homestay description generation. Cloud Backend: Implemented Firebase Firestore and Cloudinary for real-time data synchronization and optimized media management. Reactive UI: Developed a declarative frontend using Jetpack Compose and Kotlin Flow.
-                        </p>
-                        <div class="tech-stack">
-                            <span>Kotlin</span>
-                            <span>Jetpack Compose</span>
-                            <span>Material 3</span>
-                            <span>Firebase</span>
-                            <span>Cloudinary</span>
-                            <span>Gemini 1.5 Flash</span>
-                            <span>MVVM</span>
-                        </div>
-                        <div class="project-card__actions">
-                            <a href="https://github.com/shodhanshetty12" target="_blank" rel="noopener noreferrer" class="btn btn--primary">GitHub</a>
-                            <a href="#" class="btn btn--ghost project-demo is-disabled" aria-disabled="true">Demo</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card glass reveal reveal--delay">
-                        <div class="project-card__header">
-                            <span class="project-card__tag">SaaS Platform</span>
-                            <h3>SYNEXIS, SaaS Retail Operating System</h3>
-                        </div>
-                        <p>
-                            Built a full-stack SaaS retail platform for inventory management, sales tracking, customer records, supplier operations, and business analytics across multiple store locations with JWT-based authentication and role-based authorization.
-                        </p>
-                        <div class="tech-stack">
-                            <span>React</span>
-                            <span>TypeScript</span>
-                            <span>Node.js</span>
-                            <span>Express.js</span>
-                            <span>PostgreSQL</span>
-                            <span>Prisma ORM</span>
-                        </div>
-                        <div class="project-card__actions">
-                            <a href="https://github.com/shodhanshetty12" target="_blank" rel="noopener noreferrer" class="btn btn--primary">GitHub</a>
-                        </div>
-                    </article>
-
-                    <article class="project-card glass reveal reveal--delay-2">
-                        <div class="project-card__header">
-                            <span class="project-card__tag">IoT</span>
-                            <h3>IoT Based Smart Irrigation System</h3>
-                        </div>
-                        <p>
-                            Built a real-time smart irrigation system using ESP32, DHT11, soil moisture sensor, and relay module to automate water flow based on moisture thresholds, with a responsive web dashboard for monitoring sensor data and irrigation status.
-                        </p>
-                        <div class="tech-stack">
-                            <span>ESP32</span>
-                            <span>DHT11</span>
-                            <span>Soil Moisture Sensor</span>
-                            <span>Relay Module</span>
-                            <span>Web Dashboard</span>
-                        </div>
-                        <div class="project-card__actions">
-                            <a href="https://github.com/shodhanshetty12" target="_blank" rel="noopener noreferrer" class="btn btn--primary">GitHub</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="certifications">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Certifications</span>
-                    <h2>Professional certifications</h2>
-                    <p>
-                        Certifications and achievements aligned with my resume, including Salesforce Trailblazer credentials, database, programming, and machine learning certifications.
-                    </p>
-                </div>
-
-                <div class="cert-toolbar glass reveal" id="certToolbar">
-                    <div class="cert-toolbar__search">
-                        <label for="certSearch" class="visually-hidden">Search certifications</label>
-                        <input type="search" id="certSearch" placeholder="Search certifications..." autocomplete="off">
-                    </div>
-                    <div class="cert-toolbar__filters" id="certFilters" role="tablist" aria-label="Certification categories">
-                        <button type="button" class="pill cert-filter is-active" data-filter="all">All</button>
-                        <button type="button" class="pill cert-filter" data-filter="AI &amp; Machine Learning">AI &amp; Machine Learning</button>
-                        <button type="button" class="pill cert-filter" data-filter="Database">Database</button>
-                        <button type="button" class="pill cert-filter" data-filter="Programming">Programming</button>
-                    </div>
-                </div>
-
-                <div class="salesforce-section glass reveal" id="salesforceSection"></div>
-
-                <div class="dynamic-grid" id="certificationsGrid" aria-live="polite"></div>
-            </div>
-        </section>
-
-        <section class="section" id="publication">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Publication</span>
-                    <h2>Research publication</h2>
-                    <p>
-                        A publication area styled to feel formal and recruiter-credible, with support for future IEEE or conference links.
-                    </p>
-                </div>
-
-                <div class="dynamic-grid" id="publicationsGrid" aria-live="polite"></div>
-            </div>
-        </section>
-
-        <section class="section" id="resume">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Resume</span>
-                    <h2>Resume overview</h2>
-                    <p>
-                        Embedded resume access with a direct download action and recruiter-friendly summary cards.
-                    </p>
-                </div>
-
-                <div class="resume-layout">
-                    <div class="resume-side glass reveal">
-                        <div class="resume-stats">
-                            <article class="mini-stat">
-                                <strong class="counter" data-target="7" data-suffix="+">0</strong>
-                                <span>Projects completed</span>
-                            </article>
-                            <article class="mini-stat">
-                                <strong class="counter" data-target="7" data-suffix="">0</strong>
-                                <span>Certifications</span>
-                            </article>
-                            <article class="mini-stat">
-                                <strong class="counter" data-target="0" data-suffix="" id="resumeToolsCounter">0</strong>
-                                <span>Tools Worked With</span>
-                            </article>
-                            <article class="mini-stat">
-                                <strong class="counter" data-target="1" data-suffix="">0</strong>
-                                <span>Research publication</span>
-                            </article>
-                        </div>
-
-                        <div class="resume-actions">
-                            <a href="doc/resume.pdf" class="btn btn--primary" download="Shodhan_Kumar_Shetty_Resume.pdf">Download Resume</a>
-                            <a href="doc/resume.pdf" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">Open PDF</a>
-                        </div>
-                    </div>
-
-                    <div class="resume-viewer glass reveal reveal--delay">
-                        <iframe src="doc/resume.pdf" title="Resume PDF viewer"></iframe>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="section" id="contact">
-            <div class="container">
-                <div class="section-heading reveal">
-                    <span class="eyebrow">Contact</span>
-                    <h2>Let’s build something strong</h2>
-                    <p>
-                        Open to software engineering opportunities, internships, Android roles, and product-focused development work.
-                    </p>
-                </div>
-
-                <div class="contact-layout">
-                    <div class="contact-cards reveal">
-                        <article class="contact-card glass">
-                            <span class="contact-card__label">Email</span>
-                            <a href="mailto:shodhankumarshetty963@gmail.com">shodhankumarshetty963@gmail.com</a>
-                        </article>
-                        <article class="contact-card glass">
-                            <span class="contact-card__label">LinkedIn</span>
-                            <a href="https://www.linkedin.com/in/shodhan-kumar-shetty-182568252" target="_blank" rel="noopener noreferrer">shodhan-kumar-shetty-182568252</a>
-                        </article>
-                        <article class="contact-card glass">
-                            <span class="contact-card__label">GitHub</span>
-                            <a href="https://github.com/shodhanshetty12" target="_blank" rel="noopener noreferrer">shodhanshetty12</a>
-                        </article>
-
-                    </div>
-
-                    <form class="contact-form glass reveal reveal--delay" id="contactForm">
-                        <label>
-                            <span>Name</span>
-                            <input type="text" name="name" placeholder="Your name" required>
-                        </label>
-                        <label>
-                            <span>Email</span>
-                            <input type="email" name="email" placeholder="you@example.com" required>
-                        </label>
-                        <label>
-                            <span>Subject</span>
-                            <input type="text" name="subject" placeholder="Opportunity, project, or collaboration" required>
-                        </label>
-                        <label>
-                            <span>Message</span>
-                            <textarea name="message" rows="6" placeholder="Tell me about the role, project, or collaboration." required></textarea>
-                        </label>
-                        <button type="submit" class="btn btn--primary btn--full">Send Message</button>
-                        <p class="form-note">This form opens your mail client with the message prefilled.</p>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer__grid glass">
-                <div>
-                    <h3>Shodhan Kumar Shetty</h3>
-                    <p>Android Developer, Full-Stack Developer, AI Enthusiast, and Computer Science Engineer.</p>
-                </div>
-                <div>
-                    <h4>Quick Links</h4>
-                    <ul class="footer__links">
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#education">Education</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#certifications">Certifications</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer__bottom">
-                <p>&copy; 2026 Shodhan Kumar Shetty. All rights reserved.</p>
-                <a href="#top" class="back-to-top">Back to top</a>
-            </div>
-        </div>
-    </footer>
-
-    <button class="floating-top glass" id="floatingTop" type="button" aria-label="Back to top" hidden>
-        ↑ Top
-    </button>
-
-    <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" hidden>
-        <div class="cert-modal__backdrop" data-close-modal></div>
-        <div class="cert-modal__panel glass">
-            <button class="cert-modal__close" type="button" aria-label="Close preview" data-close-modal>&times;</button>
-            <div class="dynamic-card__icon" id="certModalIcon">SF</div>
-            <div class="dynamic-card__meta">
-                <span id="certModalIssuer">Issuer</span>
-                <span id="certModalDate">Date</span>
-            </div>
-            <h3 id="certModalTitle">Certificate Title</h3>
-            <p id="certModalDescription">Certificate description</p>
-            <div class="project-card__actions">
-                <a href="#" class="btn btn--primary" id="certModalOpenLink" target="_blank" rel="noopener noreferrer">Open Certificate</a>
-                <button type="button" class="btn btn--ghost" data-close-modal>Cancel</button>
-            </div>
-        </div>
-    </div>
-
-    <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-    <script src="app.js?v=20260614-content"></script>
-</body>
-</html>
+#labOpen{border-radius:50%;width:44px;height:44px;flex:none;display:grid;place-items:center;background:linear-gradient(145deg,#488bff,#214bd3);color:white;border:1px solid #80b2ff;box-shadow:0 3px 16px #205aff38}
+#labOpen:hover,#labOpen:focus-visible{transform:translateY(-2px);box-shadow:0 0 0 4px #568cff33}
+#menu,#theme{min-width:36px;min-height:44px}
+.brand,.talk{white-space:nowrap}
+.copy{pointer-events:auto}
+#contact>*{min-width:0}#contact .link{max-width:100%}
+#pages{overscroll-behavior:contain}.toolbar{position:sticky;top:0;background:var(--panel);z-index:1}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(min-width:1001px) and (max-width:1190px){.bar{gap:12px;width:94%}nav{gap:16px}.talk{padding-inline:14px}}
+@media(max-width:760px){.bar{width:94%;gap:6px}.talk{padding:7px 10px}.social{flex-wrap:wrap;row-gap:10px}}
+@media(max-width:416px){.brand{font-size:1.03rem}.brand svg{width:25px;margin-right:4px}.talk{font-size:.8rem;padding:6px 8px}.bar{gap:3px}}
+@media(max-width:355px){.bar .talk{display:none}.social{column-gap:11px}.social small{padding-left:9px;font-size:.8rem}}
+@media(max-height:500px) and (min-width:560px){
+ #lab{width:min(98vw,780px)}.labHeader{padding:6px 10px 0}
+ #lab .studio{display:grid;grid-template-columns:1fr 42%;align-items:center;gap:6px;padding:4px 10px 8px}
+ #lab .stage{width:min(100%,max(140px,calc(96dvh - 120px)))}
+ #lab .studio .views{grid-template-columns:1fr 1fr}
+ #lab .viewer-controls button,#lab .viewer-controls #pause{width:34px}
+}
+@media(prefers-reduced-motion:no-preference){#lab[open]{animation:popLab .2s ease-out}@keyframes popLab{from{opacity:0;transform:translateY(-10px) scale(.975)}to{opacity:1;transform:none}}}
+#lab .viewer-controls{z-index:3}
+#lab .viewer-controls #fitBody{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;width:48px;height:42px;line-height:1;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;border-radius:10px}
+#fitBody span+span{font-size:11px;color:var(--accent)}
+#lab .stage.magnified #actor3d{cursor:move}
+#lab .stage.magnified:after{content:"↕ Drag to pan · ↔ Rotate";position:absolute;left:50%;bottom:5px;transform:translateX(-50%);font-size:11px;font-weight:bold;white-space:nowrap;padding:4px 10px;background:#060911de;color:white;border-radius:14px;pointer-events:none;z-index:2;animation:hideHint 2.8s forwards}
+@keyframes hideHint{0%,78%{opacity:1}100%{opacity:0}}
+</style>
+<script defer src="portfolio.js?v=17"></script></head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#hero"><svg viewBox="0 0 40 40" width="38" aria-hidden="true"><path fill="#558aff" d="M11 3h29l-6 8H14l-3 4h17l-6 8H4L0 17z"/><path fill="currentColor" d="M29 37H0l6-8h20l3-4H12l6-8h18l4 6z"/></svg>Shodhan<span>.</span></a>
+<nav id="nav"><a href="#hero">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+<details id="more"><summary>More</summary><div><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#publication">Publication</a><a href="#resume">Resume</a><a href="#contact">Contact</a></div></details></nav>
+<button id="theme" aria-label="Switch color theme"><i data-icon="sun"></i></button><a class="btn talk" href="#contact">Let's talk</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation"><i data-icon="menu"></i></button>
+<button type="button" id="labOpen" aria-label="Open 3D lab" aria-haspopup="dialog" aria-controls="lab" aria-expanded="false" title="Open 3D lab"><svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="none"><path d="M4 10 18 3l14 7v16l-14 7-14-7Z" stroke="currentColor" stroke-width="1.5"/><path d="m4 10 14 6 14-6M18 16v17" stroke="currentColor" opacity=".32" stroke-width="1.4"/><text x="18" y="23" fill="currentColor" font-family="Manrope,sans-serif" font-size="13" font-weight="700" text-anchor="middle">3D</text></svg></button>
+</div></header>
+<main>
+<section id="hero"><div class="wrap hero">
+<div class="copy">
+<div class="intro"><span></span>Hello, I'm</div>
+<h1>Shodhan<br>Kumar Shetty<span>.</span></h1>
+<h2>Full-Stack &amp; Android Developer</h2>
+<p>I’m curious about how things work, so I build them to find out. I pick up new tools quickly, work through one problem at a time, and keep refining what I make.</p>
+<div class="actions"><a class="btn primary" href="#projects"><i data-icon="code"></i>View projects</a><a class="btn" href="doc/resume.pdf" download><i data-icon="download"></i>Download resume</a></div>
+<div class="social"><a href="https://github.com/shodhanshetty12" aria-label="GitHub"><i data-icon="github"></i></a><a href="https://www.linkedin.com/in/shodhan-kumar-shetty-182568252" aria-label="LinkedIn"><i data-icon="linkedin"></i></a><a href="mailto:shodhankumarshetty963@gmail.com" aria-label="Email"><i data-icon="mail"></i></a><small><i data-icon="pin"></i>Mangalore, India</small></div>
+</div>
+<div class="art globeArt">
+<canvas id="globe" tabindex="0" aria-label="Interactive network globe. Drag to rotate, pinch to zoom or use arrow keys."></canvas>
+<div class="globeBar"><button id="spin" aria-label="Pause globe"></button></div></div>
+</div>
+<div class="wrap stats"><div><i data-icon="folder"></i><strong>7+</strong>Projects</div><div><i data-icon="award"></i><strong>7</strong>Certifications</div><div><i data-icon="stack"></i><strong id="count"></strong>Tools &amp; technologies</div><div><i data-icon="book"></i><strong>1</strong>Research publication</div></div>
+</section>
+<div class="wrap">
+<section id="about" class="split"><img loading="lazy" decoding="async" fetchpriority="low" src="assets/images/profile.jpg" alt="Shodhan Kumar Shetty"><div>
+<small>About me</small><h2>Computer science engineer</h2>
+<p>My first Android internship took me from an idea for a homestay app to building separate experiences for hosts and travellers. Today, supporting live websites at UnifyCX gives me a view of what happens after deployment.</p>
+<p>I graduated from Alva’s Institute of Engineering and Technology with a B.E. in Computer Science and a CGPA of 7.68. My work spans Android, full-stack SaaS, database management and IoT. I’m also a Salesforce developer, Trailhead Ranger and published researcher.</p>
+<p>I’m interested in building accessible, reliable products, exploring generative AI and n8n workflow automation, and taking on freelance software development and IT support work.</p>
+</div></section>
+<section id="experience"><small>Experience</small><h2>Work &amp; internships</h2>
+<article class="job"><aside><div class="logo unify" role="img" aria-label="UnifyCX"></div>10 July 2026 – Present<br>Mangalore, Karnataka</aside>
+<div><h3>UnifyCX Pvt Ltd</h3><b>Junior Associate – Operations · NFD / Bluehost Technical Support</b>
+<p>I resolve website and hosting issues for Bluehost customers across shared, WordPress and e-commerce hosting. I troubleshoot multiple sites at once, correcting DNS records, resolving email delivery problems and investigating security issues. I use SSH and FTP to diagnose failed deployments and restore site access. I also guide customers through hosting upgrades.</p>
+<p>Confirmed as Junior Associate – Operations on 8 October 2026. Following my promotion, I’m training to move into advanced and dedicated hosting support.</p>
+<div class="docs" data-doc="UnifyCX" data-title="Confirmation letter"></div></div></article>
+<article class="job"><aside><div class="logo mind" role="img" aria-label="MindMatrix"></div>2 Feb – 18 May 2026<br>Remote</aside>
+<div><h3>MindMatrix Inc.</h3><b>Android Developer Intern (GenAI)</b>
+<p>I built Namma-HomeStay in Kotlin and Jetpack Compose, integrating Gemini to help hosts write listing descriptions. I also completed Salesforce Trailhead and Google Skills Boost training.</p>
+<details><summary>Internship responsibilities &amp; achievements</summary><ul class="experience-list">
+<li>Completed structured Salesforce Trailhead and Google Skills Boost learning programs.</li>
+<li>Earned Salesforce Agentblazer Champion 2025.</li>
+<li>Earned Salesforce Agentblazer Champion 2026.</li>
+<li>Earned Salesforce Agentforce Innovator 2026.</li>
+<li>Earned Salesforce Developer 2025 certification.</li>
+<li>Achieved Salesforce Ranger status.</li>
+<li>Developed the AI-powered Namma HomeStay Android application.</li>
+<li>Built modern Android UI using Jetpack Compose and Material 3.</li>
+<li>Implemented MVVM Architecture and Repository Pattern.</li>
+<li>Used Kotlin Coroutines and Flow for asynchronous state management.</li>
+<li>Integrated Firebase Firestore for real-time synchronization.</li>
+<li>Integrated Cloudinary for cloud media storage and management.</li>
+<li>Integrated Google Gemini 1.5 Flash for AI-generated homestay descriptions.</li>
+<li>Designed Host and Traveler workflows.</li>
+<li>Participated in testing, debugging, and feature optimization.</li>
+</ul></details>
+<div class="docs" data-doc="InternshipCertificate" data-title="Internship completion letter"></div></div></article></section>
+<section id="projects"><small>Projects</small><h2>Selected work</h2><div class="projects"><article><div class="visual"><i data-icon="phone"></i></div><div class="pad"><small>Android + AI</small><h3>Namma-HomeStay</h3><p>I built an Android app that helps hosts create listings with Gemini 1.5 Flash. Firestore syncs updates, Cloudinary stores photos, and Compose and Kotlin Flow keep the interface up to date.</p><div class="tech-stack">
+<span>Kotlin</span>
+<span>Jetpack Compose</span>
+<span>Material 3</span>
+<span>Firebase</span>
+<span>Cloudinary</span>
+<span>Gemini 1.5 Flash</span>
+<span>MVVM</span>
+</div><details><summary>App walkthrough</summary><p>Hosts add photos and property details, then review a description generated by Gemini. Travellers browse listings, explore nearby places, open directions and send an inquiry to the host.</p></details><a class="link" href="https://github.com/shodhanshetty12">GitHub profile</a></div></article><article><div class="visual"><i data-icon="stack"></i></div><div class="pad"><small>SaaS Platform</small><h3>SYNEXIS</h3><p>Built a full-stack SaaS retail platform for inventory management, sales tracking, customer records, supplier operations, and business analytics across multiple store locations with JWT-based authentication and role-based authorization.</p><div class="tech-stack">
+<span>React</span>
+<span>TypeScript</span>
+<span>Node.js</span>
+<span>Express.js</span>
+<span>PostgreSQL</span>
+<span>Prisma ORM</span>
+</div><a class="link" href="https://github.com/shodhanshetty12">GitHub profile</a></div></article><article><div class="visual"><i data-icon="sprout"></i></div><div class="pad"><small>IoT</small><h3>Smart Irrigation</h3><p>Built a real-time smart irrigation system using ESP32, DHT11, soil moisture sensor, and relay module to automate water flow based on moisture thresholds, with a responsive web dashboard for monitoring sensor data and irrigation status.</p><div class="tech-stack">
+<span>ESP32</span>
+<span>DHT11</span>
+<span>Soil Moisture Sensor</span>
+<span>Relay Module</span>
+<span>Web Dashboard</span>
+</div><a class="link" href="https://github.com/shodhanshetty12">GitHub profile</a></div></article></div></section>
+<section id="skills"><small>Skills</small><h2>Technical stack</h2><article class="row"><b>Programming Languages</b><div class="skill-badges">
+<span>Java</span>
+<span>Kotlin (Intermediate)</span>
+<span>C (Intermediate)</span>
+<span>Python (Basic)</span>
+</div></article><article class="row"><b>Android Development</b><div class="skill-badges">
+<span>Jetpack Compose</span>
+<span>Android SDK</span>
+<span>Material 3</span>
+<span>Coroutines</span>
+<span>Flow</span>
+</div></article><article class="row"><b>Frontend</b><div class="skill-badges">
+<span>React</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+</div></article><article class="row"><b>Backend</b><div class="skill-badges">
+<span>Node.js</span>
+<span>Express.js</span>
+<span>REST APIs</span>
+</div></article><article class="row"><b>Databases & Cloud</b><div class="skill-badges">
+<span>PostgreSQL</span>
+<span>MySQL</span>
+<span>Firebase</span>
+<span>Prisma ORM</span>
+<span>Cloudinary API</span>
+</div></article><article class="row"><b>Tools</b><div class="skill-badges">
+<span>Git</span>
+<span>GitHub</span>
+<span>Android Studio</span>
+<span>Eclipse</span>
+<span>VS Code</span>
+<span>Postman</span>
+<span>Vercel</span>
+</div></article><article class="row"><b>AI Tools</b><div class="skill-badges">
+<span>Cursor</span>
+<span>Claude</span>
+<span>Codex</span>
+<span>Devin</span>
+<span>Trae</span>
+<span>Replit</span>
+</div></article><article class="row"><b>Documentation & Design</b><div class="skill-badges">
+<span>Overleaf (LaTeX)</span>
+<span>Solid Edge CAD</span>
+</div></article><article class="row"><b>Hosting &amp; support</b><div class="skill-badges"><span>Shared hosting</span><span>WordPress hosting</span><span>E-commerce hosting</span><span>DNS records</span><span>SSH</span><span>FTP</span><span>Email troubleshooting</span><span>Website security</span></div></article></section>
+<section id="education"><small>Education</small><h2>Academic background</h2><article class="row"><b>2022 – 2026</b><div><h3>Bachelor of Engineering in Computer Science</h3>Alva's Institute of Engineering and Technology, Karnataka<p>CGPA: 7.68</p></div></article><article class="row"><b>2020 – 2022</b><div><h3>Pre-University Studies (PCMC)</h3>Alva's Pre-University College, Mangalore, Karnataka<p>Percentage: 79.89%</p></div></article><article class="row"><b>Completed 2020</b><div><h3>CBSE</h3>M.K. Shetty Central School, Moodbidri, Karnataka<p>Percentage: 72.64%</p></div></article></section>
+<section id="certifications"><small>Certifications</small><h2>Credentials &amp; achievements</h2>
+<details class="sf"><summary>Salesforce Trailhead · Ranger</summary><ul></ul><a class="link" href="https://www.salesforce.com/trailblazer/fka50vtwlibhq5qk6l">View Trailblazer profile</a></details>
+<div class="filters"><input type="search" aria-label="Search certifications" placeholder="Search certifications"><div></div></div>
+<div id="results" aria-live="polite"></div></section>
+<section id="publication"><small>Research publication · March 2026</small><h2>IoT-Driven Smart Irrigation for Precision Agriculture: Challenges and Prototype Demonstration</h2><p>Global AI Summit 2025 · Technically co-sponsored by IEEE UP Section</p>
+<a class="link" href="https://ieeexplore.ieee.org/abstract/document/11410721">Read on IEEE Xplore</a><div class="docs" data-doc="IEEE" data-title="Conference certificate"></div></section>
+<section id="resume"><small>Resume</small><h2>Shodhan Kumar Shetty</h2><p>Android development, full-stack engineering, AI applications and research.</p><div class="docs" data-doc="resume" data-title="Resume"></div><a href="doc/resume.pdf" target="_blank" rel="noopener" class="link">Open PDF in a new tab</a></section>
+<section id="contact" class="split"><div><small>Contact</small><h2>Let's talk.</h2><p>I’m open to software engineering opportunities, Android roles, internships and product collaborations.</p><a class="link" href="mailto:shodhankumarshetty963@gmail.com">shodhankumarshetty963@gmail.com</a><p><a href="https://github.com/shodhanshetty12">GitHub</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/shodhan-kumar-shetty-182568252">LinkedIn</a></p></div>
+<form><label>Name<input required name="name" autocomplete="name"></label><label>Email<input required name="email" type="email" autocomplete="email"></label><label>Subject<input required name="subject"></label><label>Message<textarea rows="4" required name="message"></textarea></label><button class="primary btn">Open email draft</button><p>Opens your mail app with the message filled in.</p></form></section>
+<footer><details><summary>3D credits</summary><div class="credit"><a href="https://sketchfab.com/3d-models/gojira-b82d93499eca4414b6292f42d72840fa" target="_blank" rel="noopener">Gojira</a> by Ready player mecha · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Shared body and animation rig<br><a href="https://sketchfab.com/3d-models/evolved-godzilla-d769ec6f43f54845956f2a05c15ef0a4">Evolved Godzilla</a> by savounited · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Adapted face, scales and Evolved dorsal plates</div></details>© 2026 Shodhan Kumar Shetty <a href="#top">Back to top</a></footer>
+</div></main>
+<dialog aria-labelledby="title"><div class="toolbar"><b id="title"></b><button id="zoom">Zoom</button><a download>Download PDF</a><button aria-label="Close preview" id="close">×</button></div><div id="pages"></div></dialog>
+<dialog id="lab" aria-label="Godzilla 3D lab"><div class="labHeader"><div class="variants" role="group" aria-label="Godzilla form"><button aria-pressed="true">Godzilla</button><button aria-pressed="false">Thermonuclear Godzilla</button><button aria-pressed="false">Godzilla Evolved</button></div><button id="labClose" aria-label="Close 3D lab">×</button></div><div class="studio"><div class="stage"><img id="poster" loading="lazy" decoding="async" fetchpriority="low" src="poster.webp" alt="Godzilla with luminous blue dorsal plates"><canvas id="actor3d" tabindex="0" aria-label="Godzilla in 3D. Drag horizontally or use left and right arrows to rotate. Pinch or use plus and minus to zoom. When zoomed in, drag vertically or use the up and down arrows to move the model. Use two fingers to pan freely. Tap Fit to see the full body. Press Home to reset."></canvas>
+<canvas id="effects" aria-hidden="true"></canvas>
+<div class="viewer-controls" role="group" aria-label="3D controls">
+<button id="less" aria-label="Zoom out">−</button><button id="fitBody" title="Fit full body" aria-label="Fit full body at 100%"><span id="scale">100%</span><span>Fit</span></button><button id="plus" aria-label="Zoom in">+</button>
+<button id="reset" aria-label="Reset view" title="Reset view"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4v6h6M3 10a9 9 0 1 1 2 8"/></svg></button>
+<button id="pause" aria-label="Pause animation"></button><button id="iceSound" aria-label="Play ice and roar" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9h4l6-5v16l-6-5H3Z"/><path class="off" d="m16 9 6 6m0-6-6 6"/><path class="on" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg></button></div></div>
+<div class="views" role="group" aria-label="Animation mode">
+<button aria-pressed="true">Original</button><button aria-pressed="false">Atomic Strike</button><button aria-pressed="false">Stalk</button><button aria-pressed="false">Rise</button><button aria-pressed="false">Atomic</button><button aria-pressed="false">Hollow Earth Drill</button>
+</div>
+<div id="status" role="status">Loading model…</div>
+</div></dialog>
+</body></html>
